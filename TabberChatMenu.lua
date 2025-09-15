@@ -580,11 +580,11 @@ UI.SettingsBlockPosition = {
 
         chatPlaceholder = TChatLib.UI.FramePlaceholder:Create({
             width = commonStore:Get("chatWidth"),
-            height = 40,
+            height = 32,
             text = "ChatFrameEditBox placeholder",
             onDragStop = function(x, y)
-                positionY:SetValue(y)
                 positionX:SetValue(x)
+                positionY:SetValue(y)
             end
         })
 

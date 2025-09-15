@@ -188,11 +188,12 @@ TChatLib.UI.FramePlaceholder = {
                 instance.settings.onDragStart(x, y)
             end
         end)
+
         f:SetScript("OnDragStop", function()
             f:StopMovingOrSizing()
             if instance.settings.onDragStop then
                 local x = math.floor(f:GetLeft())
-                local y = math.floor(UIParent:GetHeight()) - math.floor(f:GetTop())
+                local y = math.floor(f:GetTop())
 
                 instance.settings.onDragStop(x, y)
             end
@@ -211,15 +212,19 @@ TChatLib.UI.FramePlaceholder = {
         return instance
     end,
     SetPointX = function(self, x)
-        local y = math.floor(UIParent:GetHeight()) - math.floor(self.f:GetTop())
-        self.f:SetPoint("TOPLEFT", UIParent, "TOPLEFT", x, y)
+        self.x = x
+
+        local y = self.y
+        self.f:SetPoint("TOPLEFT", UIParent, "BOTTOMLEFT", x, y)
     end,
     SetWidth = function(self, width)
         self.f:SetWidth(width)
     end,
     SetPointY = function(self, y)
-        local x = math.floor(self.f:GetLeft())
-        self.f:SetPoint("TOPLEFT", UIParent, "TOPLEFT", x, -y)
+        self.y = y
+
+        local x = self.x
+        self.f:SetPoint("TOPLEFT", UIParent, "BOTTOMLEFT", x, y)
     end,
     Show = function(self)
         self.f:Show()

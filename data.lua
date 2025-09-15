@@ -14,7 +14,7 @@ if not TCNamespace then
     TCNamespace = {}
 end
 
--- time in seconds then PM will dissapear 
+-- time in seconds then PM will dissapear
 TCNamespace.WHISPER_DISSAPEAR = 20
 -- time in seconds when chat will unstick
 TCNamespace.CHAT_UNSTICK = 20

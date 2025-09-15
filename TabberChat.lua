@@ -224,14 +224,15 @@ commonStore:onRestore(function()
 
     if utils.tobool(ENABLE_REPOSITION) then
         ChatFrameEditBox:ClearAllPoints()
-        local CHAT_HEIGHT = 100
         local chatWidth = 200
         if utils.tobool(ENABLE_CUSTOM_WIDTH) then
             chatWidth = CHAT_WIDTH
         end
 
-        ChatFrameEditBox:SetPoint("BOTTOMLEFT", UIParent, "TOPLEFT", CHAT_X, -CHAT_Y)
-        ChatFrameEditBox:SetPoint("BOTTOMRIGHT", UIParent, "TOPLEFT", CHAT_X + chatWidth, -CHAT_Y - CHAT_HEIGHT)
+        local chatHeight = ChatFrameEditBox:GetHeight()
+
+        ChatFrameEditBox:SetPoint("BOTTOMLEFT", UIParent, "BOTTOMLEFT", CHAT_X, CHAT_Y - chatHeight)
+        ChatFrameEditBox:SetPoint("BOTTOMRIGHT", UIParent, "BOTTOMLEFT", CHAT_X + chatWidth, CHAT_Y - chatHeight)
     end
 
     if utils.tobool(ENABLE_MODERN_DESIGN) then
