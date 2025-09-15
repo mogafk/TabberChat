@@ -1,0 +1,15 @@
+## Interface: 11200
+## Title: |cffBADA55Tabber|cffffffffChat
+## Notes: Navigate through chats with Tab
+## Author: mogafk
+## Version: 1.0.0
+## RequiredDeps:
+## SavedVariables:
+## SavedVariablesPerCharacter: TabberChatDB
+
+TCLib\init.lua
+TCLib\utils.lua
+TCLib\UI.lua
+data.lua
+TabberChatMenu.lua
+TabberChat.lua
