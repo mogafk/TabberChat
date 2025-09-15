@@ -2,7 +2,7 @@
 ## Title: |cffBADA55Tabber|cffffffffChat
 ## Notes: Navigate through chats with Tab
 ## Author: mogafk
-## Version: 1.0.0
+## Version: 1.0.1
 ## RequiredDeps:
 ## SavedVariables:
 ## SavedVariablesPerCharacter: TabberChatDB
